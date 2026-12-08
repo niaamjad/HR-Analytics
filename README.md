@@ -43,19 +43,14 @@ The Power BI report (`HR_Analytics_Dashboard.pbix`) is designed with a unified v
 * **KPIs:** Total Employees (`1,470`), Attrition Count (`237`), Attrition Rate (`16.12%`), Avg Monthly Income (`$6,503`).
 * **Visuals:** Attrition Rate by Job Role (with a `16.1%` company average reference line), Attrition by OverTime, Attrition by Age Group, and Attrition by Department.
 
-![Executive Overview](images/executive_overview.png)
-
 ### 2. Compensation & Career Progression
 * **KPIs:** Avg Monthly Income (`$6,503`), Avg Attrition Income (`$4,787`), Avg Years at Company (`7.01`), Avg Years Since Promotion (`2.19`).
 * **Visuals:** Avg Monthly Income by Job Level & Attrition, Attrition Rate by Years at Company (filtered to `≤20` years to eliminate small-sample retirement spikes), Attrition Rate by Income Bracket, and Attrition Rate by Years Since Last Promotion.
-
-![Compensation & Career Progression](images/compensation_tenure.png)
 
 ### 3. Satisfaction & Culture
 * **KPIs:** Attrition Rate (`16.12%`), Avg Job Satisfaction (`2.73 / 4`), Avg Work-Life Balance (`2.76 / 4`), Avg Distance From Home (`9.19 Miles`).
 * **Visuals:** Conditional-formatted Heatmap Matrix of Job Satisfaction vs. Work-Life Balance, Attrition Rate by Business Travel, Attrition Rate by Environment Satisfaction, and Avg Years with Current Manager by Attrition.
 
-![Satisfaction & Culture](images/satisfaction_culture.png)
 
 ---
 
