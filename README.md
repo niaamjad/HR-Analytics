@@ -2,6 +2,9 @@
 
 An end-to-end data analytics project analyzing employee turnover drivers using the **IBM HR Analytics Dataset** (1,470 employees). This repository combines **Python** for data cleaning, feature engineering, and exploratory data analysis with an interactive, three-page **Power BI** executive dashboard.
 
+![Executive Overview](HR/03_PowerBI_Dashboard/hr-executive-overview.png)
+![Compensation](HR/03_PowerBI_Dashboard/hr-compensation.png)
+![Satisfaction](HR/03_PowerBI_Dashboard/hr-satisfaction.png)
 ---
 
 ## Project Overview
